@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#08090D">
+
+    <title>Errors | Pando Network</title>
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+     <link rel="icon" href="/multimedia/Png-Img-Web/PandoWikiIcon.png" type="image/x-icon">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="Errors.css">
+
+    <!-- Database -->
+    <script src="/data/buscador-errores.js" defer></script>
+
+    <!-- JavaScript -->
+    <script src="/sections/Errors/Errors.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="header-left">
+
+            <button class="menu-toggle" id="menuButton"
+                aria-label="Open menu" aria-expanded="false">
+
+                <span class="menu-lines">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+            </button>
+
+
+            <a href="/index.html" class="brand">
+
+                <span class="brand-symbol"></span>
+
+                <span class="brand-name">
+                    <strong>PANDO</strong> NETWORK
+                    <span class="brand-divider">|</span>
+                    Wiki
+                </span>
+
+            </a>
+
+        </div>
+
+
+        <div class="header-right">
+
+            <a href="/index.html" class="home-button">
+                Back to home
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- SIDEBAR OVERLAY -->
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar" aria-hidden="true">
+
+        <div class="sidebar-top">
+
+            <div class="sidebar-heading">
+
+                <span>NAVIGATION</span>
+
+                <button class="close-button" id="closeMenu"
+                    aria-label="Close menu">
+
+                    &times;
+
+                </button>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+            <nav class="navigation">
+
+                <a href="/index.html" class="nav-link">
+                    <span class="nav-indicator"></span>
+                    Home
+                </a>
+
+                <a href="/sections/Guias/Guias.html" class="nav-link">
+                    <span class="nav-indicator"></span>
+                    Guides
+                </a>
+
+                <a href="Errors.html" class="nav-link active" aria-current="page">
+                    <span class="nav-indicator"></span>
+                    Errors
+                </a>
+
+                <a href="/sections/Annoucements/Announcements.html" class="nav-link">
+                    <span class="nav-indicator"></span>
+                    Announcements
+                </a>
+
+                <a href="/sections/HelpCenter/HelpCenter.html" class="nav-link">
+                    <span class="nav-indicator"></span>
+                    Help Center
+                </a>
+
+            </nav>
+
+        </div>
+
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-bottom">
+
+            <span class="sidebar-brand">
+                PANDO NETWORK
+            </span>
+
+            <span class="sidebar-credit">
+                Developed Wiki by
+                <a href="https://pandoproject.net/u/Gleook" target="_blank">
+                    <span class="sidebar-author">Gleook</span>
+                </a>
+            </span>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="content-shell">
+
+
+            <!-- PAGE HEADING -->
+            <section class="page-heading">
+
+                <span class="page-eyebrow">
+                    <span class="eyebrow-indicator"></span>
+                    KNOWLEDGE BASE
+                </span>
+
+                <h1>Errors</h1>
+
+                <p>
+                    Find information about known errors,
+                    their descriptions and the platforms
+                    or services they affect.
+                </p>
+
+                <div class="heading-divider"></div>
+
+            </section>
+
+
+            <!-- ERRORS SECTION -->
+            <section class="errors-section">
+
+                <div class="section-heading">
+
+                    <div class="section-title">
+
+                        <span class="section-eyebrow">
+                            ERROR DATABASE
+                        </span>
+
+                        <h2>Error Library</h2>
+
+                        <p class="errors-message">
+                            Browse known errors using the available categories.
+                        </p>
+
+                    </div>
+
+                    <span class="error-count" id="errorCount">
+                        0 ERRORS
+                    </span>
+
+                </div>
+
+
+                <!-- CATEGORY FILTERS -->
+                <div class="categories-container" id="categoriesContainer">
+                    <!-- Categories generated by Errors.js -->
+                </div>
+
+
+                <!-- ERRORS FEED -->
+                <div class="errors-container"
+                    id="errorsContainer"
+                    aria-live="polite">
+
+                    <!-- Errors generated by Errors.js -->
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <span>
+                <a href="https://pandoproject.net" target="_blank">
+                    PANDO NETWORK
+                </a>
+            </span>
+
+            <span>
+                <a href="https://discord.gg/a9VxCCse42"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <span class="sidebar-author">Community</span>
+
+                </a>
+            </span>
+
+            <span class="footer-copyright">
+                © 2027 Pando Network. All rights reserved.
+            </span>
+
+            <span>
+                Developed by
+                <a href="https://pandoproject.net/u/Gleook" target="_blank">
+                    <span class="sidebar-author">Gleook</span>
+                </a>
+            </span>
+
+            <span>Information Center</span>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
